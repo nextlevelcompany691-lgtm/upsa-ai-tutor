@@ -1,0 +1,24 @@
+
+BIOLOGY 101: CELL STRUCTURE AND FUNCTION
+
+Chapter 1: Introduction to Cells
+A cell is the basic unit of life. All living organisms are composed of one or more cells. 
+Cells come in two main types: prokaryotic cells (bacteria) and eukaryotic cells (animals, plants).
+
+Key Terms:
+- Prokaryotic: Cells without a nucleus; found in bacteria
+- Eukaryotic: Cells with a membrane-bound nucleus; found in animals and plants
+- Organelle: A specialized sub-unit within a cell bound by a membrane
+
+Chapter 2: Cell Organelles
+The nucleus contains an organism's genetic information. 
+Mitochondria are the powerhouses of the cell, producing ATP.
+Ribosomes synthesize proteins.
+The endoplasmic reticulum transports molecules.
+The Golgi apparatus packages and ships proteins.
+Lysosomes break down waste materials.
+
+Chapter 3: Cell Division
+Mitosis is the process of cell division that produces two identical daughter cells.
+Meiosis produces four genetically different sex cells.
+The cell cycle consists of G1 phase, S phase, G2 phase, and M phase.

@@ -1,0 +1,22 @@
+
+ECONOMICS FUNDAMENTALS
+
+Chapter 1: Basic Concepts
+Supply and demand are fundamental to market economics. Supply refers to the quantity of a good that producers are willing to produce at various prices. Demand refers to the quantity of goods that consumers are willing to buy at various prices.
+
+Key Principles:
+- Law of Supply: As price increases, quantity supplied increases
+- Law of Demand: As price increases, quantity demanded decreases
+- Market Equilibrium: Where supply equals demand
+
+Chapter 2: Market Types
+Perfect Competition: Many buyers and sellers, identical products, free entry/exit
+Monopoly: One seller dominates the market
+Oligopoly: Few large sellers control most of the market
+Monopolistic Competition: Many sellers with differentiated products
+
+Chapter 3: Economic Indicators
+GDP (Gross Domestic Product): Total value of goods and services produced
+Inflation Rate: Rate at which prices increase over time
+Unemployment Rate: Percentage of workforce that is jobless
+Interest Rates: Cost of borrowing money

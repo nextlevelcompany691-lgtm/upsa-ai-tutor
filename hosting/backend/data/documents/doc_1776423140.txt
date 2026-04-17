@@ -1,0 +1,28 @@
+
+PHYSICS - LAWS OF MOTION
+
+Newton's First Law: An object at rest stays at rest and an object in motion stays in motion unless acted upon by an external force.
+
+Newton's Second Law: Force equals mass times acceleration (F = ma). The acceleration of an object is directly proportional to the net force acting on it.
+
+Newton's Third Law: For every action, there is an equal and opposite reaction.
+
+Friction: A force that opposes motion between surfaces in contact. Types include static friction and kinetic friction.
+
+Momentum: The product of an object's mass and velocity (p = mv). Momentum is conserved in collisions.
+
+Work: Force applied over a distance. Work = Force × Distance × cos(angle).
+
+Energy: The capacity to do work. Types include kinetic energy and potential energy.
+
+Power: The rate at which work is done. Power = Work / Time.
+
+Pressure: Force per unit area. Pressure = Force / Area.
+
+Equilibrium: When the net force on an object is zero, the object is in equilibrium.
+
+Circular Motion: Motion in a circular path at constant speed. Requires centripetal force directed toward the center.
+
+Gravitational Force: Attracts all objects with mass. F = G(m₁m₂)/r²
+
+Simple Machines: Devices that make work easier. Include levers, pulleys, inclined planes, screws, wedges, and wheels.

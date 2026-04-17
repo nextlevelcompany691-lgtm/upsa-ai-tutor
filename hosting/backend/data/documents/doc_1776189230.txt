@@ -1,0 +1,9 @@
+# ECONOMICS 101: Opportunity Cost
+
+Opportunity cost is the value of the next-highest-valued alternative use of that resource. For example, if you spend time studying, the opportunity cost is the time you could have spent working.
+In Ghana, an example of opportunity cost is a farmer deciding between planting cocoa or maize on a single plot of land. If they choose cocoa, the opportunity cost is the maize harvest they gave up.
+
+## Key Exam Principles
+1. Resources are scarce.
+2. Every choice has an opportunity cost.
+3. Rational people think at the margin.

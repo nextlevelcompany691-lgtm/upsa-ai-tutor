@@ -1,0 +1,22 @@
+
+PHYSICS - NEWTON'S LAWS
+
+Newton's First Law: An object at rest stays at rest and an object in motion stays in motion unless acted upon by an external force.
+
+Newton's Second Law: F = ma. The acceleration of an object is directly proportional to the net force acting on it and inversely proportional to its mass.
+
+Newton's Third Law: For every action, there is an equal and opposite reaction.
+
+Friction: A force that opposes motion between surfaces. Static friction prevents motion, kinetic friction acts on moving objects.
+
+Momentum: p = mv (mass times velocity). Momentum is conserved in collisions.
+
+Work: Force applied over a distance: W = F x d. Measured in Joules.
+
+Power: Rate of work: P = W/t. Measured in Watts.
+
+Acceleration: Rate of change of velocity. a = v/t or a = F/m.
+
+Velocity: Speed with direction. Can be constant or changing.
+
+Mass: Amount of matter in an object. Affects resistance to acceleration (inertia).

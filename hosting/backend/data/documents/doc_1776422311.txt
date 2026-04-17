@@ -1,0 +1,22 @@
+
+THERMODYNAMICS - UPSA Physics Course
+
+Chapter 1: Fundamental Concepts
+Thermodynamics is the study of heat, work, and energy transfer in physical systems.
+Temperature is a measure of the average kinetic energy of particles in a substance.
+Heat is the transfer of thermal energy between objects at different temperatures.
+
+Key Definitions:
+- Internal Energy: The total kinetic and potential energy of all particles in a system
+- Enthalpy: A measure of total heat content
+- Entropy: A measure of disorder or randomness in a system
+- Gibbs Free Energy: Determines spontaneity of reactions
+
+Chapter 2: Laws of Thermodynamics
+First Law: Energy cannot be created or destroyed, only transformed (Conservation of Energy)
+Formula: Change in internal energy = heat added - work done
+
+Second Law: Total entropy of an isolated system always increases
+This explains why processes are irreversible and why perpetual motion machines are impossible.
+
+Third Law: The entropy of a perfect crystal at absolute zero is zero.

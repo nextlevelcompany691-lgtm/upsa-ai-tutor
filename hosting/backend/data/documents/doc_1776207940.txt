@@ -1,0 +1,7 @@
+Chapter 1: Financial Accounting
+Debits and credits are the foundation of double-entry bookkeeping.
+A debit increases assets and decreases liabilities.
+A credit decreases assets and increases liabilities.
+Chapter 2: Management Accounting
+Cost-volume-profit analysis helps businesses plan for profit.
+Fixed costs do not change with output. Variable costs do.

@@ -1,0 +1,61 @@
+PRINCIPLES OF MODERN ECONOMICS — UPSA Course Material
+
+Chapter 1: Introduction to Economics
+Economics is the study of how societies manage scarce resources. The basic economic problem arises because human wants are unlimited while resources are limited. This scarcity forces individuals, businesses, and governments to make choices about production and consumption.
+
+Key economic concepts:
+1. Opportunity Cost: The value of the next best alternative forgone when making a choice. For example, if you choose to study, the opportunity cost is the income you could have earned by working.
+
+2. Production Possibility Frontier (PPF): A curve showing the maximum production levels of two goods an economy can produce with available resources. Points on the curve represent efficient production.
+
+3. Supply and Demand: The foundation of market economics. Demand refers to the quantity of goods consumers are willing to buy at different prices. Supply refers to the quantity producers are willing to supply at different prices.
+
+Law of Demand: As the price of a good increases, the quantity demanded decreases (inverse relationship), assuming other factors remain constant (ceteris paribus).
+
+Law of Supply: As the price of a good increases, the quantity supplied increases (positive relationship), holding other factors constant.
+
+Market Equilibrium: The point where quantity supplied equals quantity demanded. At this price (equilibrium price), there is no tendency for change.
+
+Chapter 2: Business Structures and Organization
+Different business structures have different legal and financial implications:
+
+Sole Proprietorship: A business owned and operated by one person. The owner has unlimited liability, meaning personal assets can be seized to pay business debts. However, the owner keeps all profits and has complete control.
+
+Partnership: A business owned by two or more people who share management responsibilities and profits. In a general partnership, all partners have unlimited liability. In a limited partnership, limited partners have liability only up to their investment.
+
+Limited Liability Company (LLC): A hybrid structure offering limited liability to all members while maintaining flexibility in taxation and management. Members' personal assets are protected from business obligations.
+
+Corporation: A legal entity separate from its owners (shareholders). It has limited liability for shareholders but faces double taxation (corporate level and shareholder dividend level). Corporations can raise capital easily through stock issuance.
+
+Chapter 3: Accounting Principles
+The Double Entry System: Every transaction affects at least two accounts. The fundamental equation is: Assets = Liabilities + Equity
+
+Key Accounting Principles:
+1. Matching Principle: Record expenses in the same period as the revenues they help generate.
+2. Revenue Recognition: Record revenue when earned, not necessarily when cash is received.
+3. Conservation Principle: When uncertain, use valuations that don't overstate assets or income.
+4. Consistency: Use the same accounting methods consistently period to period.
+
+The Income Statement shows revenues, expenses, and net income over a period. The Balance Sheet shows assets, liabilities, and equity at a specific point in time. The Cash Flow Statement shows cash inflows and outflows from operations, investing, and financing.
+
+Chapter 4: Microeconomics and Consumer Behavior
+Utility: The satisfaction derived from consuming a good or service. Total Utility increases as more units are consumed, but Marginal Utility (satisfaction from one additional unit) eventually decreases.
+
+Law of Diminishing Marginal Utility: As consumption of a good increases, the satisfaction from each additional unit eventually decreases.
+
+Elasticity of Demand: Measures how responsive quantity demanded is to price changes. If demand is elastic (|elasticity| > 1), consumers are very responsive to price changes. If inelastic, demand doesn't change much with price.
+
+Income Effect: When prices fall, consumers can purchase more with the same income. Substitution Effect: When one good becomes cheaper relative to others, consumers substitute toward it.
+
+Consumer Surplus: The difference between what consumers are willing to pay and what they actually pay. Producer Surplus: The difference between the price received and the minimum price producers would accept.
+
+Chapter 5: International Economics
+Comparative Advantage: A country has comparative advantage in producing a good if its opportunity cost is lower than other countries. Specialization based on comparative advantage increases total production and trade benefits all parties.
+
+Exchange Rates: The price of one currency in terms of another. Appreciation of a currency makes exports more expensive and imports cheaper. Depreciation makes exports cheaper and imports more expensive.
+
+Balance of Payments: A record of all transactions between a country and the rest of the world, divided into current account (trade, income) and capital account (investment flows).
+
+Trade Barriers: Tariffs (taxes on imports), quotas (limits on import quantities), and subsidies affect international trade patterns and consumer prices.
+
+This course material covers essential economics principles for UPSA examinations. Students should focus on understanding the fundamental concepts, their applications, and how they interconnect.

@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UPSA AI Smart Tutor – Study Smarter, Score Higher</title>
+  <meta name="description"
+    content="UPSA AI Smart Tutor is your all-in-one academic platform with AI tutoring, exam generation, GPA calculator, and personalized study planner to help you ace every exam." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=3" />
+  <script src="https://js.paystack.co/v1/inline.js" defer></script>
+</head>
+
+<body>
+  <!-- Theme script needs to run immediately to prevent flash -->
+  <script>
+    // Instant theme apply — must run before any paint
+    (function () {
+      var t = localStorage.getItem('theme') || 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- ===== LANDING PAGE ===== -->
+  <div id="landing-page" class="landing-page">
+    <nav class="lp-nav">
+      <div class="lp-logo">
+        <img src="images/LOGO.png" alt="UPSA Logo">
+        <span>UPSA AI TUTOR</span>
+      </div>
+      <div class="lp-nav-btns">
+        <button id="theme-toggle-lp" class="btn-icon theme-toggle-btn" onclick="toggleTheme()"
+          title="Toggle Dark/Light Mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="btn-text" onclick="showAuth('login')">Sign In</button>
+        <button class="btn-primary-sm" onclick="showAuth('register')">Get Started</button>
+      </div>
+    </nav>
+
+    <header class="lp-hero">
+      <div class="hero-content">
+        <div class="hero-badge">🎓 Built for UPSA Students</div>
+        <h1 class="hero-title">Study <span class="text-gradient">Smarter</span>, Not Harder.</h1>
+        <p class="hero-subtitle">The all-in-one AI academic platform designed to help you master your courses, generate
+          smart exams, and acing every result.</p>
+        <div class="hero-btns">
+          <button class="btn-primary-lg" onclick="showAuth('register')">Start Learning Free →</button>
+          <div class="hero-users">
+            <div class="user-avatars">
+              <span style="background:#5b3ef5">A</span>
+              <span style="background:#f97316">J</span>
+              <span style="background:#10b981">S</span>
+            </div>
+            <span>Joined by 200+ students</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="glass-card g-1">
+          <div class="g-icon">🤖</div>
+          <div class="g-text">
+            <strong>AI Chat</strong>
+            <span>Professor GPT is ready</span>
+          </div>
+        </div>
+        <div class="glass-card g-2">
+          <div class="g-icon">📝</div>
+          <div class="g-text">
+            <strong>Exam Engine</strong>
+            <span>20 Questions Generated</span>
+          </div>
+        </div>
+        <div class="glass-card g-3">
+          <div class="g-icon">📊</div>
+          <div class="g-text">
+            <strong>GPA: 3.85</strong>
+            <span>Top 5% of Class</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="lp-features">
+      <h2 class="section-tag">Core Features</h2>
+      <div class="bento-grid">
+        <div class="bento-item b-large">
+          <div class="bento-icon">🤖</div>
+          <h3>Multi-Model AI Tutors</h3>
+          <p>Switch between GPT-4, Gemini, and Claude. Get different perspectives on complex topics instantly.</p>
+          <img src="images/LOGO.png" alt="AI" class="bento-img"
+            style="opacity:0.1;position:absolute;bottom:-20px;right:-20px;width:150px">
+        </div>
+        <div class="bento-item b-medium">
+          <div class="bento-icon">📄</div>
+          <h3>Smart Exam Engine</h3>
+          <p>Upload your slides (PDF/PPTX) and let AI generate realistic exam questions tailored to your materials.</p>
+        </div>
+        <div class="bento-item b-small">
+          <div class="bento-icon">📊</div>
+          <h3>GPA Tracking</h3>
+          <p>Monitor your academic progress and forecast your final grade.</p>
+        </div>
+        <div class="bento-item b-small">
+          <div class="bento-icon">📅</div>
+          <h3>AI Study Planner</h3>
+          <p>Automatically scheduled study sessions based on your workload.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="lp-footer">
+      <p>© 2026 UPSA AI Smart Tutor. Developed by NEXTLEVEL.</p>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="tel:0596181222">Support: 0596181222</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ===== AUTH SCREEN ===== -->
+  <div id="auth-screen" class="auth-screen hidden">
+    <div class="auth-bg-blobs">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+    </div>
+    <div class="auth-card" id="login-card" style="z-index:2;position:relative">
+      <div class="auth-logo">
+        <img src="images/LOGO.png" alt="UPSA Logo"
+          style="width:48px;height:48px;object-fit:contain;border-radius:12px;background:#fff;padding:4px;box-shadow:0 0 15px rgba(91,62,245,0.3)">
+        <div>
+          <div class="auth-logo-name">UPSA AI TUTOR</div>
+          <div class="auth-logo-sub">Smart Learning Platform</div>
+        </div>
+      </div>
+      <h1 class="auth-title">Welcome back 👋</h1>
+      <p class="auth-subtitle">Sign in to continue studying smarter.</p>
+
+
+
+      <div class="form-group">
+        <label class="form-label">EMAIL</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">📧</span>
+          <input type="email" id="login-username" class="form-input" placeholder="Your account email" />
+        </div>
+      </div>
+      <div class="form-group">
+        <div class="form-label-row">
+          <label class="form-label">PASSWORD</label>
+          <a class="forgot-link" onclick="showForgot()">Forgot password?</a>
+        </div>
+        <div class="form-input-wrap">
+          <span class="form-icon">🔒</span>
+          <input type="password" id="login-password" class="form-input" placeholder="Your password" />
+          <span class="form-icon-right toggle-pw" onclick="togglePw(this)">👁️</span>
+        </div>
+      </div>
+
+      <button class="btn-primary btn-full" id="btn-signin" onclick="doLogin()">
+        → Sign In
+      </button>
+      <p class="auth-footer-text">Don't have an account? <a onclick="showRegister()" class="link-accent">Create one
+          free</a></p>
+    </div>
+
+    <div class="auth-card hidden" id="register-card" style="z-index:2;position:relative">
+      <div class="auth-logo">
+        <img src="images/LOGO.png" alt="UPSA Logo"
+          style="width:48px;height:48px;object-fit:contain;border-radius:12px;background:#fff;padding:4px;box-shadow:0 0 15px rgba(91,62,245,0.3)">
+        <div>
+          <div class="auth-logo-name">UPSA AI TUTOR</div>
+          <div class="auth-logo-sub">Smart Learning Platform</div>
+        </div>
+      </div>
+      <h1 class="auth-title">Create Account ✨</h1>
+      <p class="auth-subtitle">Join thousands of students studying smarter.</p>
+      <div class="form-group">
+        <label class="form-label">FULL NAME</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">👤</span>
+          <input type="text" id="reg-name" class="form-input" placeholder="Your full name" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">EMAIL</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">📧</span>
+          <input type="email" id="reg-email" class="form-input" placeholder="Your email" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">PASSWORD</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">🔒</span>
+          <input type="password" id="reg-password" class="form-input" placeholder="Create password" />
+        </div>
+      </div>
+      <button class="btn-primary btn-full" onclick="doRegister()">✨ Create Account</button>
+      <p class="auth-footer-text">Already have an account? <a onclick="showLogin()" class="link-accent">Sign in</a></p>
+    </div>
+
+    <!-- FORGOT CARD -->
+    <div class="auth-card hidden" id="forgot-card" style="z-index:2;position:relative">
+      <h1 class="auth-title">Forgot Password? 🔒</h1>
+      <p class="auth-subtitle">Enter your email and we'll send you an OTP.</p>
+      <div class="form-group">
+        <label class="form-label">EMAIL</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">📧</span>
+          <input type="email" id="forgot-email" class="form-input" placeholder="Your account email" />
+        </div>
+      </div>
+      <button class="btn-primary btn-full" onclick="doForgotPassword()">Send OTP →</button>
+      <p class="auth-footer-text"><a onclick="showLogin()" class="link-accent">Return to login</a></p>
+    </div>
+
+    <!-- RESET CARD -->
+    <div class="auth-card hidden" id="reset-card" style="z-index:2;position:relative">
+      <h1 class="auth-title">Reset Password 🔑</h1>
+      <p class="auth-subtitle">Verify your code and set a new password.</p>
+      <div class="form-group">
+        <label class="form-label">verification code (otp)</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">🔢</span>
+          <input type="text" id="reset-otp" class="form-input" placeholder="6-digit code" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">NEW PASSWORD</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">🔒</span>
+          <input type="password" id="reset-password" class="form-input" placeholder="Enter new password" />
+        </div>
+      </div>
+      <button class="btn-primary btn-full" onclick="doResetPassword()">Update Password ✨</button>
+      <p class="auth-footer-text">Didn't get code? <a onclick="showForgot()" class="link-accent">Resend</a></p>
+    </div>
+
+    <!-- VERIFICATION CARD -->
+    <div class="auth-card hidden" id="verify-card" style="z-index:2;position:relative">
+      <h1 class="auth-title">Verify Email 📨</h1>
+      <p class="auth-subtitle">We sent a 6-digit code to your email.</p>
+      <div class="form-group">
+        <label class="form-label">ENTER CODE</label>
+        <div class="form-input-wrap">
+          <span class="form-icon">🔢</span>
+          <input type="text" id="verify-otp" class="form-input" placeholder="000000" maxlength="6" />
+        </div>
+      </div>
+      <button class="btn-primary btn-full" onclick="doVerifyEmail()">Verify & Join ✨</button>
+      <p class="auth-footer-text">Wrong email? <a onclick="showRegister()" class="link-accent">Start over</a></p>
+    </div>
+  </div>
+
+  <!-- ===== MAIN APP ===== -->
+  <div id="app" class="app hidden">
+    <div id="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-logo">
+        <img src="images/LOGO.png" alt="UPSA"
+          style="width:36px;height:36px;object-fit:contain;border-radius:8px;background:#fff;padding:3px;box-shadow:0 0 10px rgba(91,62,245,0.2)">
+        <div class="sidebar-logo-text">
+          <div class="sidebar-logo-name">UPSA AI TUTOR</div>
+          <div class="sidebar-logo-sub">Smart Platform</div>
+        </div>
+      </div>
+
+      <div class="sidebar-section-label">MAIN</div>
+      <nav class="sidebar-nav">
+        <a class="nav-item active" data-page="dashboard" onclick="navigate('dashboard')">
+          <span class="nav-icon">🏠</span> Dashboard
+        </a>
+        <a class="nav-item" data-page="new-exam" onclick="navigate('new-exam')">
+          <span class="nav-icon">💡</span> Smart Exam Engine
+        </a>
+        <a class="nav-item" data-page="ai-tutor" onclick="navigate('ai-tutor')">
+          <span class="nav-icon">🤖</span> AI Tutors
+          <span class="badge-new">NEW</span>
+        </a>
+        <a class="nav-item" data-page="study-tools" onclick="navigate('study-tools')">
+          <span class="nav-icon">📚</span> Study Tools
+          <span class="badge-new">NEW</span>
+        </a>
+        <a class="nav-item" data-page="subjects" onclick="navigate('subjects')">
+          <span class="nav-icon">📗</span> My Subjects
+        </a>
+        <a class="nav-item" data-page="study-groups" onclick="navigate('study-groups')">
+          <span class="nav-icon">👥</span> Study Groups
+        </a>
+      </nav>
+
+      <div class="sidebar-section-label">PROGRESS</div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" data-page="my-exams" onclick="navigate('my-exams')">
+          <span class="nav-icon">📝</span> My Exams
+        </a>
+        <a class="nav-item" data-page="weak-topics" onclick="navigate('weak-topics')">
+          <span class="nav-icon">🔄</span> Weak Topics
+        </a>
+        <a class="nav-item" data-page="gpa-calculator" onclick="navigate('gpa-calculator')">
+          <span class="nav-icon">📊</span> GPA Calculator
+        </a>
+        <a class="nav-item" data-page="study-planner" onclick="navigate('study-planner')">
+          <span class="nav-icon">📅</span> Study Planner
+        </a>
+        <a class="nav-item" data-page="certificates" onclick="navigate('certificates')">
+          <span class="nav-icon">🏆</span> Certificates
+        </a>
+        <a class="nav-item" data-page="leaderboard" onclick="navigate('leaderboard')">
+          <span class="nav-icon">🥇</span> Leaderboard
+        </a>
+      </nav>
+
+      <div class="sidebar-section-label">ACCOUNT</div>
+      <nav class="sidebar-nav">
+        <a class="nav-item" data-page="profile" onclick="navigate('profile')">
+          <span class="nav-icon">👤</span> Profile
+        </a>
+        <a class="nav-item" data-page="subscription" onclick="navigate('subscription')">
+          <span class="nav-icon">💎</span> Subscription
+          <span class="badge-pro">PRO</span>
+        </a>
+        <a class="nav-item" data-page="referral" onclick="navigate('referral')">
+          <span class="nav-icon">🎁</span> Referral &amp; Agents
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="sidebar-user-avatar" id="sidebar-avatar">W</div>
+          <div class="sidebar-user-info">
+            <div class="sidebar-user-name" id="sidebar-username">Student</div>
+            <div class="sidebar-user-meta" id="sidebar-plan">0/50 exams</div>
+          </div>
+        </div>
+        <button class="btn-signout" onclick="doSignOut()">⏏ Sign out</button>
+        <div
+          style="font-size:9px;color:rgba(255,255,255,0.3);text-align:center;margin-top:14px;letter-spacing:0.5px;line-height:1.4">
+          DEVELOPED BY NEXTLEVEL<br>CALL ON 0596181222</div>
+      </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <!-- Top bar -->
+      <div class="topbar">
+        <button class="hamburger" onclick="toggleSidebar()">☰</button>
+        <div class="topbar-right">
+          <button class="theme-toggle btn-icon" id="theme-toggle-btn" onclick="toggleTheme()"
+            title="Toggle Light/Dark Theme"
+            style="border:none;background:var(--surface-2);font-size:18px;width:36px;height:36px;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;">🌙</button>
+          <span class="verified-badge">✅ Verified</span>
+          <div class="topbar-notify" onclick="navigate('subscription')">💎 Upgrade</div>
+        </div>
+      </div>
+
+      <!-- Page content injected here -->
+      <div id="page-content"></div>
+    </main>
+  </div>
+
+  <!-- ===== MODALS ===== -->
+  <div id="modal-overlay" class="modal-overlay hidden" onclick="closeModal()">
+    <div id="modal-box" class="modal-box" onclick="event.stopPropagation()">
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <!-- Logic Core -->
+  <script src="js/api.js?v=70"></script>
+  <script src="js/data.js?v=70"></script>
+
+  <!-- Libraries -->
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+  <script src="js/marked.min.js?v=70"></script>
+
+  <!-- Page Components -->
+  <script src="js/pages/dashboard.js?v=70"></script>
+  <script src="js/pages/ai-tutor.js?v=70"></script>
+  <script src="js/pages/new-exam.js?v=70"></script>
+  <script src="js/pages/study-tools.js?v=70"></script>
+  <script src="js/pages/gpa-calculator.js?v=70"></script>
+  <script src="js/pages/study-planner.js?v=70"></script>
+  <script src="js/pages/my-exams.js?v=70"></script>
+  <script src="js/pages/leaderboard.js?v=70"></script>
+  <script src="js/pages/subscription.js?v=70"></script>
+  <script src="js/pages/misc-pages.js?v=70"></script>
+
+  <!-- App Shell -->
+  <script src="js/app.js?v=70"></script>
+
+
+</body>
+
+</html>

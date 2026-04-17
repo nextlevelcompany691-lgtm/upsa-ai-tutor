@@ -1,0 +1,708 @@
+0506635855
+COMPUTER APPLICATIONS IN 
+BUSINESS
+(Level 100 1st Semester) 
+slides
+Compiled by 
+LESLIE NKANSAH - SRC 
+PRESIDENT HOPEFUL ‘26’
+BSIT 101
+Computer Application in 
+Business 
+Overview of Computer 
+Applications
+Objectives Overview
+Identify the four 
+categories of 
+application software
+Differentiate among the 
+seven forms through 
+which software is 
+available
+Explain how the 
+operating system and 
+utility programs work 
+with application 
+software
+Describe characteristics 
+of a user interface
+Identify the key 
+features of widely used 
+business programs
+Discovering Computers 2012: Chapter 3
+4
+See Page 141 
+for Detailed Objectives
+Objectives Overview
+Identify the key 
+features of widely used 
+graphics and 
+multimedia programs
+Identify the key 
+features of widely used 
+home, personal, and 
+educational programs
+Discuss the advantages 
+of and ways to access 
+Web applications
+Identify the types of 
+application software 
+used in 
+communications
+Describe the learning 
+aids available for 
+application software
+Discovering Computers 2012: Chapter 3
+5
+See Page 141 
+for Detailed Objectives
+Application Software
+• Application software consists of programs 
+designed to make users more productive and/or 
+assist with personal tasks
+Discovering Computers 2012: Chapter 3
+6
+Page 142
+To make business activities more efficient
+To assist with graphics and multimedia projects
+To support home, personal, and educational tasks
+To facilitate communications
+Application Software
+Discovering Computers 2012: Chapter 3
+7
+Page 142 
+Figure 3-1
+Application Software
+• Available in a variety of forms:
+Discovering Computers 2012: Chapter 3
+8
+Pages 142 – 143
+Packaged 
+software
+Custom 
+software
+Web 
+application
+Open source 
+software
+Shareware
+Freeware
+Public-domain 
+software
+Application Software
+• System software serves as the interface between 
+the user, the application software, and the 
+computer’s hardware
+– Utility programs
+Discovering Computers 2012: Chapter 3
+9
+Page 143 
+Figure 3-2
+Discovering Computers 2012: Chapter 3
+10
+Page 145 
+Figure 3-3
+Business Software
+• Business software is application software that 
+assists people while performing business activities
+Discovering Computers 2012: Chapter 3
+11
+Page 146
+Word 
+Processing
+Spreadsheet
+Database
+Presentation
+Note Taking
+Personal 
+Information 
+Manager
+Business 
+Software for 
+Phones
+Business 
+Software 
+Suites
+Project 
+Management
+Accounting
+Document 
+Management
+Enterprise 
+Computing 
+Software
+Business Software
+• Word processing 
+software allows users 
+to create and 
+manipulate documents
+• Clip art is a collection of 
+electronic drawings, 
+photos, and other 
+images
+Discovering Computers 2012: Chapter 3
+12
+Page 147
+Figure 3-5
+Business Software
+• Additional word processing features include
+Discovering Computers 2012: Chapter 3
+13
+Page 148 
+Figure 3-6
+AutoCorrect
+AutoFormat
+Collaboration
+Columns
+Grammar 
+Checker
+Ink Input
+Macros
+Mail Merge
+Reading 
+Layout
+Research
+Search and 
+Replace
+Smart Tags
+Tables
+Templates
+Thesaurus
+Tracking 
+Changes
+Voice 
+Recognition
+Web Page 
+Development
+Business Software
+• Developing a document
+Discovering Computers 2012: Chapter 3
+14
+Page 149
+• Enter text and 
+numbers
+• Insert images
+• Perform other tasks
+Create a 
+document
+• Make changes to 
+existing content
+• Inserting, deleting, 
+cutting, copying, and 
+pasting
+Edit a 
+document
+• Change appearance
+• Font
+• Font size
+Format a 
+document
+Business Software
+• Spreadsheet software allows users to organize data in 
+rows and columns and perform calculations
+Discovering Computers 2012: Chapter 3
+15
+Pages 150 - 151 
+Figure 3-8
+Business Software
+• A function is a predefined formula that performs 
+common calculations
+Discovering Computers 2012: Chapter 3
+16
+Page 152 
+Figure 3-9
+FV
+NPV
+PMT
+PV
+RATE
+DATE
+NOW
+TIME
+ABS
+INT
+LN
+LOG
+ROUND
+SQRT
+SUM
+AVERAGE
+COUNT
+MAX
+MIN
+STDEV
+IF
+Business Software
+• Charting depicts data in a spreadsheet in 
+graphical form
+Discovering Computers 2012: Chapter 3
+17
+Pages 152 – 153 
+Figure 3-10
+Business Software
+• A database is a collection of data organized in a manner 
+that allows access, retrieval, and use of that data
+– Database software allows users to create, access, and manage 
+a database
+Discovering Computers 2012: Chapter 3
+18
+Page 153 
+Figure 3-11
+Business Software
+• Presentation software 
+allows users to create 
+visual aids for 
+presentations to 
+communicate ideas, 
+messages, and other 
+information to a group
+Discovering Computers 2012: Chapter 3
+19
+Page 154 
+Figure 3-12
+Discovering Computers 2012: Chapter 3
+20
+Page 155 
+Figure 3-13
+Business Software
+• Note taking software is application software that 
+enables users to enter typed text, handwritten 
+comments, drawings, or sketches anywhere on a 
+page
+Discovering Computers 2012: Chapter 3
+21
+Page 156 
+Figure 3-14
+Business Software
+• A software suite is a collection of individual 
+programs available together as a unit
+• A personal information manager (PIM) is 
+application software that includes
+Discovering Computers 2012: Chapter 3
+22
+Page 156
+Appointment 
+calendar
+Address 
+book
+Notepad
+Business Software
+• Scaled down versions of software are available to 
+work with smart phones and other mobile devices
+Discovering Computers 2012: Chapter 3
+23
+Pages 156 – 157 
+Figure  3-15
+Business Software
+Project management software allows a user to plan, 
+schedule, track, and analyze the events, resources, and 
+costs of a project
+Accounting software helps companies record and report 
+their financial transactions
+Document management software provides a means for 
+sharing, distributing, and searching through documents by 
+converting them into a format that can be viewed by any 
+user
+Discovering Computers 2012: Chapter 3
+24
+Pages 157 – 158
+Figures 3-16 – 3-18
+Business Software
+• Enterprises typically require special computing 
+solutions for various functional units
+Discovering Computers 2012: Chapter 3
+25
+Page 159
+Human 
+resources
+Accounting
+Engineering
+Manufacturing
+Marketing
+Sales
+Distribution
+Customer 
+service
+Information 
+technology
+Discovering Computers 2012: Chapter 3
+26
+Page 159 
+Figure 3-19
+Graphics and Multimedia Software
+Computer-aided design 
+(CAD) software
+Desktop publishing 
+software
+Paint/Image editing 
+software
+Discovering Computers 2012: Chapter 3
+27
+Pages 160 – 161
+Figures 3-20 – 3-22
+Graphics and Multimedia Software
+Discovering Computers 2012: Chapter 3
+28
+Pages 162 – 163
+Figures 3-23 – 3-25
+Professional photo 
+editing software
+Video and audio editing 
+software
+Multimedia authoring 
+software
+Video: MediaCell Video Converter
+Discovering Computers 2012: Chapter 3
+29
+CLICK TO START
+Graphics and Multimedia Software
+• Web page authoring software helps users of all 
+skill levels create Web pages that include 
+multimedia and interactive content
+Discovering Computers 2012: Chapter 3
+30
+Page 164 
+Figure 3-26
+Software for Home, Personal, and 
+Educational Use 
+Personal finance software
+Legal software
+Tax preparation software
+Discovering Computers 2012: Chapter 3
+31
+Pages 166 – 167 
+Figures 3-28 – 3-30
+Software for Home, Personal, and 
+Educational Use 
+Personal DTP software
+Personal paint/image editing 
+software
+Personal photo editing 
+software
+Discovering Computers 2012: Chapter 3
+32
+Pages 167 – 169
+Figures 3-31 – 3-33
+Software for Home, Personal, and 
+Educational Use 
+Clip art/image gallery
+Video and audio editing 
+software
+Home design/landscaping 
+software
+Discovering Computers 2012: Chapter 3
+33
+Pages 169 – 170
+Figures 3-35 – 3-37
+Software for Home, Personal, and 
+Educational Use 
+Travel and mapping software
+Reference software
+Educational software
+Entertainment software
+Discovering Computers 2012: Chapter 3
+34
+Pages  170 – 172
+Figures 3-38 – 3-41
+Web Applications
+• A Web application is a 
+Web site that allows 
+users to access and 
+interact with software 
+from any computer or 
+device that is connected 
+to the Internet
+Discovering Computers 2012: Chapter 3
+35
+Pages 172 – 173
+Figure 3-42
+Discovering Computers 2012: Chapter 3
+36
+Page 173 
+Figure 3-43
+Application Software for 
+Communications
+Web Browser
+E-Mail
+Instant Messaging
+Chat Room
+Text, Picture, Video 
+Messaging
+RSS Aggregator
+Blogging
+Newsgroup/Message 
+Board
+FTP
+VoIP
+Video Conferencing
+Discovering Computers 2012: Chapter 3
+37
+Page 174 
+Figure 3-44
+Learning Tools for Application 
+Software
+• Online Help is the 
+electronic equivalent of 
+a user manual
+• You can ask a question 
+or access the Help 
+topics in subject or 
+alphabetical order
+Discovering Computers 2012: Chapter 3
+38
+Page 175 
+Figure 3-45a
+Learning Tools for Application 
+Software
+• Web-based Help provides updates and more 
+comprehensive resources to respond to technical 
+issues about software
+Discovering Computers 2012: Chapter 3
+39
+Page 175 
+Figure 3-45b
+Learning Tools for Application 
+Software
+• Web-based training is a 
+type of CBT that uses 
+Internet technology and 
+consists of application 
+software on the Web
+• Distance learning (DL) 
+is the delivery of 
+education at one 
+location while the 
+learning takes place at 
+other locations
+Discovering Computers 2012: Chapter 3
+40
+Page 176 
+Figure 3-46
+Summary
+How to start and interact 
+with application software
+Overview of a variety of 
+business software, graphics 
+and multimedia software, 
+and 
+home/personal/educational 
+software
+Web applications and 
+application software for 
+communications
+Learning tools for 
+application software and 
+Web-based training
+Discovering Computers 2012: Chapter 3
+41
+Page 177
+8A-42
+Project
+• Use Microsoft Word to type our textbook page.
+• The page number is 100 + the last two digits of your ID 
+number.
+• Try to type the page as similar to textbook as possible.
+• Scan images if necessary, but try to use as much text as 
+possible.
+• Type another page with Microsoft Word to show off your 
+capability.
+• Include as much graphics, sounds, HTML, mail merge, style, 
+font, type, ... as possible.
+THANK YOU
+ 
+ 
+  
+ 
+   
+BSIT 101
+Computer Application in 
+Business 
+MS-Word Processor
+Review and Modify a 
+Document
+Learning Objectives
+1.1 Use word-processing software
+1.2 Develop effective business documents
+1.3 Work with business correspondence
+1.4 Explore the Word interface
+1.5 Insert and delete text
+1.6 Format characters
+1.7 Format paragraphs
+1.8 Proofread a document
+1.9 Insert a header and a footer
+1.10 Save and close a document, and print a document
+Use Word-Processing Software
+Word Interface
+Save As Dialog Box
+Quick Reference: Developing Effective 
+Business Documents (1 of 2)
+• Consider your objectives and audience.
+• Keep your communication concise and clear.
+• Review your document several times for 
+grammar, punctuation, spelling, and proper 
+wording.
+• If possible, have a trusted colleague provide 
+feedback before you send a letter or memo.
+Quick Reference: Developing Effective 
+Business Documents (2 of 2)
+• Humor is difficult to convey in written 
+communication—try to avoid it.
+• Avoid the use of uppercase letters, which can 
+mislead a reader and convey an unintended 
+message.
+• Use active voice rather than passive voice when 
+possible.
+• Never air your frustration or anger in written 
+communication.
+Memo Style
+Letter Styles
+Components of a Letter
+Quick Reference: Business Letter 
+Components
+Document Views (1 of 2)
+• Print Layout
+• Web Layout
+• Outline view
+• Draft view
+• Read Mode
+Document Views (2 of 2)
+Nonprinting Characters
+Moving Around a Document
+Delete/Insert Text
+Navigation Key Shortcuts
+Quick Reference: Backstage View (1 
+of 2)
+1. Info — View and set document properties and security 
+permissions, inspect your document for hidden content, and 
+manage versions.
+2. New — Open a new blank document or use a template to 
+create a new document.
+3. Open — Open an existing document.
+4. Save — Save a file.
+5. Save As — Save a file with a new name, location, or file type.
+Backstage View
+Quick Reference: Backstage View (2 
+of 2)
+6. Print — Print an open document.
+7. Share — Send an open document through email, publish it as 
+a blog post, or save to OneDrive for others to view.
+8. Export — Save an open document in a different format, 
+including P D F or X P S.
+9. Close — Close an open document.
+10. Account — Gain access to product information and your Office 
+account.
+11. Options — Customize Word preferences.
+Selecting Text
+Format Characters
+Examples
+Character Formatting (1 of 2)
+Home Tab
+Mini Toolbar
+Character Formatting (2 of 2)
+Keyboard Shortcuts
+• Ctrl + [ to decrease the 
+font size
+• Ctrl + ] to increase the 
+font size
+• Ctrl + B for bold
+• Ctrl + I for italics
+• Ctrl + U for underline
+Font Dialog Box
+Typefaces
+Real World Advice: Appropriate 
+Font Choices for Business
+• Should conform to typical business standards
+• Serif font at 11-pt or 12-pt good choice
+• Accepted standard is Times New Roman 12-pt
+• Avoid ornate or abnormal fonts such as Comic Sans
+• Be consistent with use
+– One font style for headings
+– One font style for all captions
+– One font style for main body
+Font Spacing
+Monospaced and Proportional Fonts
+What is a Paragraph in Word?
+A paragraph is identified by a hard return, which is inserted 
+every time Enter is pressed.
+Using this definition, a blank line with a hard return is a 
+paragraph, and so is a single line of text, which has a hard return 
+at the end of it.
+Paragraph Alignment
+Four Alignments
+Format Paragraphs
+Paragraph and Line Spacing
+Adding Spacing Options
+The Importance of Proofreading
+• Eye enjoyed meeting u the other day. After further revue, we 
+feel Ur resume is per fict. Peas call me with any farther 
+questions.
+Spelling and Grammar
+AutoCorrect
+Find and Replace
+Insert a Header or Footer
+Two ways to add a Header or Footer:
+1. Double-click in the top or bottom margin of a document
+2. Click the Insert tab and select Header or Footer in the Header 
+& Footer group
+Header and Footer Contextual Tab
+Quick  Reference: Insert Page 
+Numbers in a Header or Footer
+1. Open the header or footer.
+2. On the Header & footer Tools Design tab, click Page Number 
+in the Header & Footer group.
+3. Select Current Position.
+4. Select Plain Number or any other desired format.
+5. Align and format the text in the header or footer as 
+necessary.
+Document Saving Options (1 of 2)
+To your computer
+•docx format
+•doc format (Previous Versions)
+•P D F format
+•Other formats
+Document Saving Options (2 of 2)
+To the cloud
+• Microsoft OneDrive
+– 15 GB
+– Office Web Apps
+Print Settings
+THANK YOU
+ 
+ 
+  
+ 
+   
+BSIT 101
+Computer Application in 
+Business 
+Creating and Styling a 
+Document
+Learning Objectives
+1. Create a new document
+2. Understand Word styles
+3. Copy and clear formats
+4. Add bullets, numbers, and symbols
+5. Set line and paragraph indents
+6. Work with templates
+7. Change page setup
+8. Change page background
+9.Use themes
+Create a New Document
+• A blank document is 
+not empty
+• Has built-in settings 
+– Preset margins
+– Font styles, colors, 
+and sizes
+– Line spacing and 
+indentation
+Display the Ruler
+Cut, Copy, and Paste Text
+To Select Text and Then Do This
+Clipboard Pane
+Work with Styles
+• Character styles
+• Paragraph styles
+Styles Gallery
+Create a New Style
+Modify an Existing Style
